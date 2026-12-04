@@ -1,0 +1,19 @@
+.DS_Store
+*.swp
+*.tmp
+*.part
+
+# never commit secrets or personal identifiers
+*.key
+*.pem
+*.token
+*.nvram
+*.efs
+*.img
+*.bin
+*.7z
+*.rar
+*.zip
+
+# but keep docs placeholders
+!.gitkeep
